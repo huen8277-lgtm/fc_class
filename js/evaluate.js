@@ -39,7 +39,7 @@
   function decodeTraits(row) {
     const t1 = decodeTraitBucket(row[5], 0, 29);
     const t2 = decodeTraitBucket(row[6], 30, 49);
-    const t3 = decodeTraitBucket(row[7], 50, 69);
+    const t3 = decodeTraitBucket(row[7], 50, 100); // 70~72, 100 등 신규 특성 포함
 
     const ordered = [...t3, ...t1, ...t2];
     const seen = new Set();
